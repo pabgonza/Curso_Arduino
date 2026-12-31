@@ -1,4 +1,4 @@
-// Revisión de una sesión de slides con Playwright (como dice CLAUDE.md): a
+// Revisión de una sesión de slides con Playwright (como dice AGENTS.md): a
 // 1280×720 activa cada slide, mide el desborde, busca imágenes rotas y saca
 // una captura por slide. Correr con browser_run_code_unsafe tras poner SESION.
 async (page) => {
